@@ -780,6 +780,109 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .bank-transfer-note { margin: 10px 0 0; color: var(--muted); font-size: 10px; line-height: 1.65; }
 .bank-transfer-note a { color: var(--forest); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 
+/* ── Focus Areas inline strip ── */
+.focus-strip {
+  background: var(--cream);
+  padding: 36px 0 44px;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+.focus-strip-inner {
+  width: min(var(--container-max), calc(100% - 112px));
+  margin-inline: auto;
+}
+.focus-strip-label {
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.focus-strip-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.focus-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+  cursor: default;
+}
+.focus-pill-icon {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  border: 1.5px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .25s cubic-bezier(.22,.68,0,1.4), box-shadow .25s ease;
+  flex-shrink: 0;
+}
+.focus-pill:hover .focus-pill-icon {
+  transform: scale(1.1) translateY(-3px);
+  box-shadow: 0 10px 28px rgba(62,16,35,.13);
+}
+.focus-pill-ring {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1px dashed;
+  pointer-events: none;
+  transition: opacity .25s;
+  opacity: 0;
+}
+.focus-pill:hover .focus-pill-ring { opacity: 1; }
+.focus-pill-emoji {
+  font-size: 28px;
+  line-height: 1;
+  user-select: none;
+}
+.focus-pill-name {
+  text-align: center;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink);
+  letter-spacing: .01em;
+  transition: color .2s;
+}
+.focus-pill:hover .focus-pill-name { color: var(--forest); }
+@media (max-width: 1000px) {
+  .focus-strip-inner { width: calc(100% - 72px); }
+  .focus-pill-icon { width: 64px; height: 64px; }
+  .focus-pill-emoji { font-size: 24px; }
+  .focus-pill-name { font-size: 9.5px; }
+}
+@media (max-width: 720px) {
+  .focus-strip-inner { width: 100%; padding-inline: 0; }
+  .focus-strip-label { padding-inline: 20px; }
+  .focus-strip-row {
+    justify-content: flex-start;
+    gap: 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding: 4px 20px 12px;
+    scrollbar-width: none;
+  }
+  .focus-strip-row::-webkit-scrollbar { display: none; }
+  .focus-pill {
+    flex: 0 0 auto;
+    width: 88px;
+    scroll-snap-align: start;
+  }
+  .focus-pill-icon { width: 60px; height: 60px; }
+  .focus-pill-emoji { font-size: 22px; }
+}
+
 /* Footer address & reg */
 .footer-reg { margin-top: 10px; color: rgba(255,255,255,.45); font-size: 9px; letter-spacing: .04em; }
 .footer-address { display: flex; align-items: flex-start; gap: 6px; margin-top: 10px; color: rgba(255,255,255,.55); font-size: 10px; line-height: 1.65; }

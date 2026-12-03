@@ -43,6 +43,18 @@ const programs = [
   },
 ];
 
+const focusAreas = [
+  { label: "Rural\nTransformation", color: "#681B38", bg: "#f2e6df", icon: "🌾" },
+  { label: "Health", color: "#2e7d6b", bg: "#e0f2ee", icon: "🩺" },
+  { label: "Education", color: "#1a5fa8", bg: "#ddeaf8", icon: "📚" },
+  { label: "Sports for\nDevelopment", color: "#b05e00", bg: "#fdecd6", icon: "⚽" },
+  { label: "Women\nEmpowerment", color: "#8b2252", bg: "#f8e4ef", icon: "✊" },
+  { label: "Disaster\nManagement", color: "#5a3e00", bg: "#f5edda", icon: "🛡️" },
+  { label: "Arts, Culture\n& Heritage", color: "#4a3080", bg: "#ede8f8", icon: "🎨" },
+  { label: "Environment\n& Animal Welfare", color: "#2d6a2d", bg: "#e2f2e2", icon: "🌿" },
+  { label: "Urban\nRenewal", color: "#1e4d6b", bg: "#dce9f5", icon: "🏙️" },
+];
+
 export default function ProgramsPage() {
   return (
     <>
@@ -56,6 +68,35 @@ export default function ProgramsPage() {
           </div>
         </div>
       </section>
+
+      {/* ── Focus Areas inline strip ── */}
+      <section className="focus-strip">
+        <div className="focus-strip-inner">
+          <p className="focus-strip-label">OUR FOCUS AREAS</p>
+          <div className="focus-strip-row">
+            {focusAreas.map((area) => (
+              <div className="focus-pill" key={area.label}>
+                <div
+                  className="focus-pill-icon"
+                  style={{ background: area.bg, borderColor: area.color + "33" }}
+                >
+                  <span className="focus-pill-emoji" role="img">{area.icon}</span>
+                  <span
+                    className="focus-pill-ring"
+                    style={{ borderColor: area.color + "22" }}
+                  />
+                </div>
+                <span className="focus-pill-name" style={{ color: "#282426" }}>
+                  {area.label.split("\n").map((line, i) => (
+                    <span key={i}>{line}{i < area.label.split("\n").length - 1 && <br />}</span>
+                  ))}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="program-list page-shell">
         {programs.map((program) => (
           <article className={`program-row ${program.tone}`} id={`program-${program.id}`} key={program.id}>
@@ -74,6 +115,7 @@ export default function ProgramsPage() {
           </article>
         ))}
       </section>
+
       <section className="programs-note section-pad">
         <div className="page-shell programs-note-inner">
           <p>Our work grows through conversation. If you&apos;re part of a community or organization with a shared purpose, we&apos;d be glad to listen.</p>

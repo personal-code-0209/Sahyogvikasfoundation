@@ -1,21 +1,20 @@
 import Link from "next/link";
-import { ArrowUpRight, MapPin, MoveUpRight } from "lucide-react";
+import Image from "next/image";
+import { ArrowUpRight, MapPin, MoveUpRight, Phone } from "lucide-react";
 
 export default function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="footer-main">
         <div className="footer-intro">
-          <Link className="brand brand-light" href="/">
-            <span className="brand-mark" aria-hidden="true">
-              <span />
-              <span />
-              <span />
-            </span>
-            <span className="brand-name">
-              SAHYOG <b>VIKAS</b>
-              <small>FOUNDATION</small>
-            </span>
+          <Link href="/" aria-label="Sahyog Vikas Foundation home">
+            <Image
+              src="/images/SVF logo design.png 2.png"
+              alt="Sahyog Vikas Foundation"
+              width={120}
+              height={48}
+              style={{ objectFit: "contain", height: "48px", width: "auto", filter: "brightness(0) invert(1)" }}
+            />
           </Link>
           <p>Building a future where every community has the support to thrive.</p>
           <div className="footer-reg">
@@ -56,8 +55,8 @@ export default function SiteFooter() {
           <a className="footer-email" href="mailto:info@sahyogvikas.org">
             info@sahyogvikas.org <ArrowUpRight size={13} />
           </a>
-          <a className="footer-email" href="mailto:Sahyogvikasfoundation@gmail.com" style={{marginTop:"6px"}}>
-            Sahyogvikasfoundation@gmail.com <ArrowUpRight size={13} />
+          <a className="footer-email" href="tel:+918368739942" style={{marginTop:"6px", display:"flex", alignItems:"center", gap:"6px"}}>
+            <Phone size={12} /> +91 83687 39942
           </a>
           <div className="footer-address">
             <MapPin size={12} />

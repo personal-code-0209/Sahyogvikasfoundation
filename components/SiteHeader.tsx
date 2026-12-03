@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useState } from "react";
 
@@ -21,16 +22,15 @@ export default function SiteHeader() {
         Rooted in community. Growing toward possibility.
       </div>
       <div className="nav-wrap">
-        <Link className="brand" href="/" aria-label="Sahyog Vikas Foundation home" onClick={() => setIsOpen(false)}>
-          <span className="brand-mark" aria-hidden="true">
-            <span />
-            <span />
-            <span />
-          </span>
-          <span className="brand-name">
-            SAHYOG <b>VIKAS</b>
-            <small>FOUNDATION</small>
-          </span>
+        <Link href="/" aria-label="Sahyog Vikas Foundation home" onClick={() => setIsOpen(false)}>
+          <Image
+            src="/images/SVF logo design.png 2.png"
+            alt="Sahyog Vikas Foundation"
+            width={120}
+            height={48}
+            style={{ objectFit: "contain", height: "48px", width: "auto" }}
+            priority
+          />
         </Link>
         <button
           aria-expanded={isOpen}

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Clock3, HandHeart, MapPin } from "lucide-react";
+import { ArrowUpRight, Clock3, HandHeart, MapPin, Phone } from "lucide-react";
 import SubmissionForm from "@/components/SubmissionForm";
 
 export const metadata: Metadata = {
@@ -35,8 +35,12 @@ export default function ContactPage() {
           </div>
           <p className="contact-email-note">
             Prefer email? Write to us at{" "}
-            <a href="mailto:Sahyogvikasfoundation@gmail.com" style={{color:"var(--forest)",fontWeight:600}}>
-              Sahyogvikasfoundation@gmail.com
+            <a href="mailto:info@sahyogvikas.org" style={{color:"var(--forest)",fontWeight:600}}>
+              info@sahyogvikas.org
+            </a>
+            {" "}or call{" "}
+            <a href="tel:+918368739942" style={{color:"var(--forest)",fontWeight:600}}>
+              +91 83687 39942
             </a>
           </p>
         </div>

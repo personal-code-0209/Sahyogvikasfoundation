@@ -230,7 +230,7 @@ export default function FounderPage() {
           <div className="fd-timeline-wrap">
             <div className="fd-timeline-list">
               {milestones.map((m, i) => (
-                <div className="fd-timeline-row" key={m.title}>
+                <div className="fd-timeline-row" key={i}>
                   <div className="fd-timeline-year">{m.year}</div>
                   <div className="fd-timeline-dot">
                     <span className="fd-dot-inner" />

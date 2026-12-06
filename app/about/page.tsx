@@ -103,7 +103,7 @@ export default function AboutPage() {
             </div>
           </div>
           <div className="about-hero-visual">
-            <div className="about-hero-photo" role="img" aria-label="सहयोग विकास फाउंडेशन के लिए साझा किया गया समुदाय का चित्र" />
+            <img src="/images/Community Welfare — Supporting families.png" alt="सहयोग विकास फाउंडेशन समुदाय" className="about-hero-photo" />
             <span className="about-hero-accent" aria-hidden="true"><Sprout size={28} /></span>
             <span className="about-image-note">लोग पहले। प्रगति साथ-साथ।</span>
           </div>
@@ -119,16 +119,15 @@ export default function AboutPage() {
             <p>यह कहानी उन लोगों और समुदायों की है जिनके प्रयासों से काम संभव होता है। फाउंडेशन की पुष्टि के बाद हम इसके पड़ाव साझा करेंगे।</p>
           </div>
           <div className="about-story-visual">
-            <div className="about-story-photo" role="img" aria-label="साथ में समय बिताते लोग; उदाहरण के लिए उपयोग किया गया चित्र" />
-            <span className="photo-placeholder-tag">उदाहरण का चित्र · फाउंडेशन का स्वीकृत चित्र यहाँ जोड़ें</span>
+            <img src="/images/Learning Together, Growing Together.png" alt="साथ में सीखते और बढ़ते लोग" className="about-story-photo" />
           </div>
         </div>
       </section>
 
       <section className="why-section section-pad">
         <div className="page-shell why-grid">
-          <div className="why-photo" role="img" aria-label="समुदाय की एक बैठक; उदाहरण के लिए उपयोग किया गया चित्र">
-            <span className="photo-placeholder-tag">उदाहरण का चित्र</span>
+          <div className="why-photo">
+            <img src="/images/Care that starts with listening.png" alt="समुदाय की बैठक" style={{width:"100%",height:"100%",objectFit:"cover",borderRadius:"inherit"}} />
           </div>
           <div className="why-copy">
             <span className="eyebrow">03 · हमारे अस्तित्व का उद्देश्य</span>
@@ -170,8 +169,7 @@ export default function AboutPage() {
       <section className="philosophy-section section-pad">
         <div className="page-shell philosophy-grid">
           <div className="philosophy-visual">
-            <div className="philosophy-photo" role="img" aria-label="बाहर मिलकर काम करते लोग; उदाहरण के लिए उपयोग किया गया चित्र" />
-            <span className="photo-placeholder-tag">उदाहरण का चित्र</span>
+            <img src="/images/Progress begins.png" alt="मिलकर काम करते लोग" className="philosophy-photo" />
           </div>
           <div className="philosophy-copy">
             <span className="eyebrow">05 · हमारा दर्शन</span>
@@ -221,7 +219,7 @@ export default function AboutPage() {
             ))}
           </div>
           <div className="approach-photo-strip">
-            <div className="approach-photo" role="img" aria-label="साथ आए समुदाय के सदस्य; उदाहरण के लिए उपयोग किया गया चित्र" />
+            <img src="/images/Learning, shaped around learners.png" alt="साथ आए समुदाय के सदस्य" className="approach-photo" style={{objectFit:"cover"}} />
             <p>हमारी कार्यशैली सीखने, प्रतिक्रिया और बदलाव के लिए हमेशा खुली है।</p>
           </div>
         </div>
@@ -236,7 +234,7 @@ export default function AboutPage() {
             <span className="journey-status"><span /> पुष्टि किए गए पड़ाव यहाँ जोड़े जाएँगे।</span>
           </div>
           <div className="journey-visual">
-            <div className="journey-photo" role="img" aria-label="समुदाय के लोग साथ में; उदाहरण के लिए उपयोग किया गया चित्र" />
+            <img src="/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg" alt="फाउंडेशन की यात्रा" className="journey-photo" />
             <div className="journey-placeholder">
               <span>हमारी यात्रा</span>
               <h3>हमारे पड़ाव,<br />सही समय पर।</h3>
@@ -247,7 +245,7 @@ export default function AboutPage() {
       </section>
 
       <section className="founder-section">
-        <div className="founder-photo" role="img" aria-label="फाउंडेशन के संस्थापक के लिए स्थान; यह वास्तविक संस्थापक का चित्र नहीं है" />
+        <img src="/images/WhatsApp Image 2026-12-06 at 9.24.03 PM.jpeg" alt="संस्थापक" className="founder-photo" style={{objectFit:"cover"}} />
         <div className="founder-copy">
           <span className="eyebrow eyebrow-light">09 · संस्थापक का संदेश</span>
           <span className="founder-quote-mark" aria-hidden="true">“</span>
@@ -267,7 +265,7 @@ export default function AboutPage() {
             <Link className="text-link" href="/contact">हमारी टीम से मिलें <ArrowRight size={16} /></Link>
           </div>
           <div className="team-photo-panel">
-            <div className="team-photo" role="img" aria-label="साथ मिलकर काम करता समूह; उदाहरण का चित्र, फाउंडेशन की टीम नहीं" />
+            <img src="/images/Local skills, future possibilities.png" alt="साथ मिलकर काम करती टीम" className="team-photo" style={{objectFit:"cover",width:"100%",height:"100%"}} />
             <div className="team-placeholder">
               <UsersRound size={20} />
               <p>पुष्टि की गई टीम जानकारी और स्वीकृत तस्वीरें यहाँ जोड़ी जाएँगी।</p>
@@ -318,8 +316,7 @@ export default function AboutPage() {
       <section className="future-section section-pad">
         <div className="page-shell future-grid">
           <div className="future-visual">
-            <div className="future-photo" role="img" aria-label="सुहानी रोशनी में हरा-भरा दृश्य; उदाहरण के लिए उपयोग किया गया चित्र" />
-            <span className="photo-placeholder-tag">उदाहरण का चित्र</span>
+            <img src="/images/Environmental Protection — Preserving.png" alt="हरा-भरा भविष्य" className="future-photo" />
           </div>
           <div className="future-copy">
             <span className="eyebrow">13 · भविष्य की दिशा</span>

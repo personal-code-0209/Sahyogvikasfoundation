@@ -79,13 +79,6 @@ export default function FounderPage() {
       <section className="fd-journey section-pad" id="founder-journey">
         <div className="page-shell">
           <div className="fd-journey-wrap">
-            <div className="fd-journey-img-col">
-              <img
-                src="/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg"
-                alt="Founder in the community"
-                className="fd-journey-img"
-              />
-            </div>
             <div className="fd-journey-text-col">
               <span className="eyebrow"><span className="label-line" />THE JOURNEY</span>
               <h2 className="fd-journey-title">From a single question<br />to <em>a thousand lives touched.</em></h2>
@@ -111,6 +104,25 @@ export default function FounderPage() {
                 registered organisation. Every programme, every focus area,
                 every decision still begins the same way — by listening first.
               </p>
+              <p>
+                Today, Sahyog Vikas Foundation touches lives across nine areas
+                of community development — from education and healthcare to
+                livelihoods and environmental care. Each area was chosen not
+                from a report, but from a real conversation with a real person
+                who needed something the world had not yet given them.
+              </p>
+              <p>
+                The foundation has grown, but the founder has not changed. The
+                same curiosity, the same humility, the same belief that no
+                problem is too small to matter and no person is too ordinary to
+                deserve dignity — these remain at the heart of everything.
+              </p>
+              <p>
+                What began as one person asking one question has become a
+                movement of volunteers, partners and community members who
+                believe, together, that change is not only possible — it is
+                already happening.
+              </p>
               <p className="fd-story-closing">
                 <em>
                   &ldquo;I did not build this foundation. The communities did.
@@ -118,11 +130,16 @@ export default function FounderPage() {
                 </em>
               </p>
             </div>
+            <div className="fd-journey-img-col">
+              <img
+                src="/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg"
+                alt="Founder in the community"
+                className="fd-journey-img"
+              />
+            </div>
           </div>
         </div>
       </section>
-
-      {/* ── Founder message ── */}
       <section className="fd-message" id="founder-message">
         <div className="fd-message-inner page-shell">
           <div className="fd-message-quote-wrap">

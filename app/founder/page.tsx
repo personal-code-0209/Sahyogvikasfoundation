@@ -130,6 +130,7 @@ export default function FounderPage() {
                   I just had the privilege of walking alongside them."
                 </em>
               </p>
+            </div>
           </div>
         </div>
       </section>

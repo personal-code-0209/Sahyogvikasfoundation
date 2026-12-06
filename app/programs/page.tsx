@@ -44,15 +44,15 @@ const programs = [
 ];
 
 const focusAreas = [
-  { label: "Rural\nTransformation", color: "#681B38", bg: "#f2e6df", img: "/images/Rural Transformation Community  in Emblem (1).png" },
-  { label: "Health", color: "#2e7d6b", bg: "#e0f2ee", img: "/images/Caring Doctor and Child Health Badge.png" },
-  { label: "Education", color: "#1a5fa8", bg: "#ddeaf8", img: "/images/Learning Together, Growing Together.png" },
-  { label: "Sports for\nDevelopment", color: "#b05e00", bg: "#fdecd6", img: "/images/Rural Sports for Development Badge.png" },
-  { label: "Women\nEmpowerment", color: "#8b2252", bg: "#f8e4ef", img: "/images/Women Empowerment_ Strength in Unity.png" },
-  { label: "Disaster\nManagement", color: "#5a3e00", bg: "#f5edda", img: "/images/Rural Women Empowerment Badge.png" },
-  { label: "Arts, Culture\n& Heritage", color: "#4a3080", bg: "#ede8f8", img: "/images/Indian Arts, Culture and Heritage Emblem.png" },
-  { label: "Environment\n& Animal Welfare", color: "#2d6a2d", bg: "#e2f2e2", img: "/images/Environment & Animal Welfare Emblem.png" },
-  { label: "Urban\nRenewal", color: "#1e4d6b", bg: "#dce9f5", img: "/images/Urban Renewal City Emblem.png" },
+  { label: "Rural\nTransformation", color: "#681B38", bg: "transparent", img: "/images/Rural Transformation Community Emblem (1).png" },
+  { label: "Health", color: "#2e7d6b", bg: "transparent", img: "/images/Caring Doctor and Child Health Badge.png" },
+  { label: "Education", color: "#1a5fa8", bg: "transparent", img: "/images/Learning Together, Growing Together.png" },
+  { label: "Sports for\nDevelopment", color: "#b05e00", bg: "transparent", img: "/images/Rural Sports for Development Badge.png" },
+  { label: "Women\nEmpowerment", color: "#8b2252", bg: "transparent", img: "/images/Women Empowerment_ Strength in Unity.png" },
+  { label: "Disaster\nManagement", color: "#5a3e00", bg: "transparent", img: "/images/Rural Women Empowerment Badge.png" },
+  { label: "Arts, Culture\n& Heritage", color: "#4a3080", bg: "transparent", img: "/images/Indian Arts, Culture and Heritage Emblem.png" },
+  { label: "Environment\n& Animal Welfare", color: "#2d6a2d", bg: "transparent", img: "/images/Environment & Animal Welfare Emblem.png" },
+  { label: "Urban\nRenewal", color: "#1e4d6b", bg: "transparent", img: "/images/Urban Renewal City Emblem.png" },
 ];
 
 export default function ProgramsPage() {

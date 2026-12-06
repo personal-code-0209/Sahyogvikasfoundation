@@ -28,18 +28,6 @@ const team = [
     img: "/images/WhatsApp Image 2026-12-06 at 9.24.03 PM.jpeg",
     quote: "Change begins when we choose to listen.",
   },
-  {
-    name: "Team Member",
-    role: "Programme Lead",
-    img: "/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg",
-    quote: "Every community has the answers — we help find them.",
-  },
-  {
-    name: "Team Member",
-    role: "Community Outreach",
-    img: "/images/WhatsApp Image 2026-12-06 at 9.24.03 PM (1).jpeg",
-    quote: "Real change is built one relationship at a time.",
-  },
 ];
 
 const awards = [

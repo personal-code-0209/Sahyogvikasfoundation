@@ -130,16 +130,6 @@ export default function FounderPage() {
                   alt="Founder in the community"
                 />
               </div>
-              <div className="fd-journey-photo-secondary">
-                <img
-                  src="/images/WhatsApp Image 2026-12-06 at 9.24.03 PM (1).jpeg"
-                  alt="Founder with community members"
-                />
-                <div className="fd-journey-stat">
-                  <span className="fd-stat-num">9</span>
-                  <span className="fd-stat-label">Focus Areas<br />of Impact</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>

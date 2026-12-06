@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 };
 
 const milestones = [
-  { year: "2026", title: "Foundation Registered", desc: "Sahyog Vikas Foundation incorporated under CIN U85500DL2022NPL404054 in New Delhi, India — marking the official beginning of our journey." },
+  { year: "2026", title: "Foundation Registered", desc: "Sahyog Vikas Foundation incorporated and registered in New Delhi, India — marking the official beginning of our journey." },
   { year: "2026", title: "Community Outreach Begins", desc: "First grassroots programmes launched across South Delhi neighbourhoods, starting conversations that shaped our nine focus areas." },
   { year: "2026", title: "Nine Focus Areas Defined", desc: "Strategic focus areas formalised spanning education, health, environment, women empowerment, rural transformation and more." },
   { year: "2027", title: "Growing Together", desc: "Expanding partnerships, volunteers and community reach — building a movement rooted in listening and local action." },
@@ -68,7 +68,7 @@ export default function FounderPage() {
             />
             <div className="fd-hero-badge">
               <span className="fd-badge-year">Est.</span>
-              <span className="fd-badge-num">2022</span>
+              <span className="fd-badge-num">2026</span>
               <span className="fd-badge-label">Delhi, India</span>
             </div>
           </div>
@@ -99,7 +99,7 @@ export default function FounderPage() {
                 everything Sahyog Vikas stands for today.
               </p>
               <p>
-                In 2022, a personal mission became a registered organisation.
+                In 2026, a personal mission became a registered organisation.
                 Every programme, every focus area, every decision still begins
                 the same way — by listening first.
               </p>

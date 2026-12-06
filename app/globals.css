@@ -1188,7 +1188,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
   letter-spacing: -.025em;
 }
 .fd-journey-title em { color: var(--forest); }
-  margin: 0 0 16px;
+.fd-journey-text-col p {
   color: var(--muted);
   font-size: 13px;
   line-height: 1.95;

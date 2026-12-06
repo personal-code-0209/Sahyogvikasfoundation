@@ -76,7 +76,7 @@ export default function ProgramsPage() {
             {focusAreas.map((area) => (
               <div className="focus-pill" key={area.lines[0]}>
                 <div className="focus-pill-icon">
-                  <img src={area.img} alt={area.lines.join(" ")} className="focus-pill-img" />
+                  <img src={area.img} alt="" className="focus-pill-img" />
                   <span className="focus-pill-ring" style={{ borderColor: area.color + "33" }} />
                 </div>
                 <span className="focus-pill-name">

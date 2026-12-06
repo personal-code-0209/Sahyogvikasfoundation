@@ -173,34 +173,7 @@ export default function FounderPage() {
         </div>
       </section>
 
-      {/* ── Team ── */}
-      <section className="fd-team section-pad">
-        <div className="page-shell">
-          <div className="section-heading">
-            <div>
-              <span className="eyebrow"><span className="label-line" />THE PEOPLE</span>
-              <h2>The hearts behind<br /><em>the work.</em></h2>
-            </div>
-            <p>Every person on this team chose to be here — not for a title, but for a purpose.</p>
-          </div>
-          <div className="fd-team-grid">
-            {team.map((member) => (
-              <article className="fd-team-card" key={member.name + member.role}>
-                <div className="fd-team-photo-wrap">
-                  <img src={member.img} alt={member.name} className="fd-team-photo" />
-                </div>
-                <div className="fd-team-body">
-                  <span className="fd-team-role">{member.role}</span>
-                  <h3>{member.name}</h3>
-                  <p className="fd-team-quote">&ldquo;{member.quote}&rdquo;</p>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── Awards ── */}
+{/* ── Awards ── */}
       <section className="fd-awards section-pad">
         <div className="page-shell">
           <div className="section-heading">

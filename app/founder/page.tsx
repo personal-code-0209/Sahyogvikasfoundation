@@ -8,10 +8,10 @@ export const metadata: Metadata = {
 };
 
 const milestones = [
-  { year: "2022", title: "Foundation Registered", desc: "Sahyog Vikas Foundation incorporated under CIN U85500DL2022NPL404054 in Delhi." },
-  { year: "2023", title: "Community Outreach Begins", desc: "First grassroots programmes launched across South Delhi neighbourhoods." },
-  { year: "2024", title: "Nine Focus Areas Defined", desc: "Strategic focus areas formalised spanning education, health, environment and more." },
-  { year: "2025", title: "Growing Together", desc: "Expanding partnerships, volunteers and community reach across India." },
+  { year: "2026", title: "Foundation Registered", desc: "Sahyog Vikas Foundation incorporated under CIN U85500DL2022NPL404054 in New Delhi, India — marking the official beginning of our journey." },
+  { year: "2026", title: "Community Outreach Begins", desc: "First grassroots programmes launched across South Delhi neighbourhoods, starting conversations that shaped our nine focus areas." },
+  { year: "2026", title: "Nine Focus Areas Defined", desc: "Strategic focus areas formalised spanning education, health, environment, women empowerment, rural transformation and more." },
+  { year: "2027", title: "Growing Together", desc: "Expanding partnerships, volunteers and community reach — building a movement rooted in listening and local action." },
 ];
 
 const values = [
@@ -227,20 +227,34 @@ export default function FounderPage() {
               <h2>From a vision to<br /><em>a growing foundation.</em></h2>
             </div>
           </div>
-          <div className="fd-timeline-list">
-            {milestones.map((m, i) => (
-              <div className="fd-timeline-row" key={m.year}>
-                <div className="fd-timeline-year">{m.year}</div>
-                <div className="fd-timeline-dot">
-                  <span className="fd-dot-inner" />
-                  {i < milestones.length - 1 && <span className="fd-dot-line" />}
+          <div className="fd-timeline-wrap">
+            <div className="fd-timeline-list">
+              {milestones.map((m, i) => (
+                <div className="fd-timeline-row" key={m.title}>
+                  <div className="fd-timeline-year">{m.year}</div>
+                  <div className="fd-timeline-dot">
+                    <span className="fd-dot-inner" />
+                    {i < milestones.length - 1 && <span className="fd-dot-line" />}
+                  </div>
+                  <div className="fd-timeline-content">
+                    <h3>{m.title}</h3>
+                    <p>{m.desc}</p>
+                  </div>
                 </div>
-                <div className="fd-timeline-content">
-                  <h3>{m.title}</h3>
-                  <p>{m.desc}</p>
-                </div>
+              ))}
+            </div>
+            <div className="fd-timeline-img-col">
+              <img
+                src="/images/Progress begins.png"
+                alt="Foundation journey"
+                className="fd-timeline-img"
+              />
+              <div className="fd-timeline-img-badge">
+                <span>Est.</span>
+                <strong>2026</strong>
+                <span>New Delhi, India</span>
               </div>
-            ))}
+            </div>
           </div>
         </div>
       </section>

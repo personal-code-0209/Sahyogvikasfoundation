@@ -1064,6 +1064,40 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .fd-value-card p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.75; }
 
 .fd-timeline { background: var(--color-surface-warm); }
+.fd-timeline-wrap {
+  display: grid;
+  grid-template-columns: 1fr .7fr;
+  gap: 64px;
+  align-items: start;
+}
+.fd-timeline-img-col {
+  position: relative;
+  align-self: start;
+}
+.fd-timeline-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-card);
+}
+.fd-timeline-img-badge {
+  position: absolute;
+  bottom: -16px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  background: var(--forest);
+  border-radius: 50%;
+  text-align: center;
+  gap: 2px;
+  transform: rotate(-8deg);
+}
+.fd-timeline-img-badge span { color: rgba(255,255,255,.6); font-size: 8px; letter-spacing: .1em; text-transform: uppercase; }
+.fd-timeline-img-badge strong { font-family: var(--serif); font-size: 26px; color: var(--color-blush); line-height: 1; }
 .fd-timeline-list { display: grid; gap: 0; margin-top: 8px; }
 .fd-timeline-row {
   display: grid;

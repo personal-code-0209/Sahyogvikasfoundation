@@ -78,56 +78,43 @@ export default function FounderPage() {
       {/* ── Emotional Journey ── */}
       <section className="fd-journey section-pad" id="founder-journey">
         <div className="page-shell">
-          <div className="fd-journey-header">
-            <span className="eyebrow"><span className="label-line" />THE JOURNEY</span>
-            <h2>From a single question<br />to <em>a thousand lives touched.</em></h2>
-          </div>
-          <div className="fd-journey-grid">
-            <div className="fd-journey-photos">
-              <div className="fd-journey-photo-main">
-                <img
-                  src="/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg"
-                  alt="Founder in the community"
-                />
-              </div>
+          <div className="fd-journey-wrap">
+            <div className="fd-journey-img-col">
+              <img
+                src="/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg"
+                alt="Founder in the community"
+                className="fd-journey-img"
+              />
             </div>
-            <div className="fd-journey-story">
+            <div className="fd-journey-text-col">
+              <span className="eyebrow"><span className="label-line" />THE JOURNEY</span>
+              <h2 className="fd-journey-title">From a single question<br />to <em>a thousand lives touched.</em></h2>
               <p className="fd-story-lead">
                 It started not with a grand plan, but with a quiet walk through
                 the lanes of Sangam Vihar — and a question that refused to leave:
-                <em> "Why do some children never get the chance to dream?"</em>
+                <em> &ldquo;Why do some children never get the chance to dream?&rdquo;</em>
               </p>
               <p>
                 Growing up witnessing the invisible walls that separate
                 opportunity from those who need it most, our founder carried a
                 deep restlessness. Not anger — but a gentle, persistent ache to
-                do something. Anything. Something real.
+                do something real.
               </p>
               <p>
                 The early days were humbling. There was no office, no funding,
                 no roadmap. Just a notebook, a phone and the willingness to sit
-                with families, listen to their stories and ask — not tell —
-                what they needed. Those conversations became the foundation of
-                everything Sahyog Vikas stands for today.
+                with families and listen. Those conversations became the
+                foundation of everything Sahyog Vikas stands for today.
               </p>
               <p>
                 In 2022, what had begun as a personal mission became a
-                registered organisation. But the founder never let the paperwork
-                change the spirit. Every programme, every focus area, every
-                decision still begins the same way it always has — by listening
-                first.
-              </p>
-              <p>
-                Today, Sahyog Vikas Foundation works across nine areas of
-                community development. But for the founder, the measure of
-                success has never been numbers. It is the child who now goes to
-                school. The woman who started her own small business. The
-                elderly man who finally received the healthcare he deserved.
+                registered organisation. Every programme, every focus area,
+                every decision still begins the same way — by listening first.
               </p>
               <p className="fd-story-closing">
                 <em>
-                  "I did not build this foundation. The communities did.
-                  I just had the privilege of walking alongside them."
+                  &ldquo;I did not build this foundation. The communities did.
+                  I just had the privilege of walking alongside them.&rdquo;
                 </em>
               </p>
             </div>

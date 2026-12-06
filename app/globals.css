@@ -307,7 +307,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .project-footnote .quiet-link { flex: 0 0 auto; font-size: 10px; }
 .stories-section { background: var(--color-blush); }
 .stories-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 77px; align-items: center; }
-.stories-photo { min-height: 445px; background: url("/images/Community Welfare — Supporting families.png") center / cover; border-radius: var(--radius-card); }
+.stories-photo { min-height: 445px; background: url("/images/Community Welfare â€” Supporting families.png") center / cover; border-radius: var(--radius-card); }
 .stories-copy { position: relative; }
 .stories-mark { display: block; height: 60px; margin-top: 16px; color: var(--forest); font-family: var(--serif); font-size: 94px; line-height: 1; }
 .stories-copy h2 { margin-top: 4px; font-size: clamp(38px, 4.2vw, 52px); }
@@ -520,7 +520,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .donate-form-card-header h3 { margin: 0 0 2px; font-family: var(--serif); font-size: 18px; font-weight: 400; }
 .donate-form-card-header p { margin: 0; color: var(--muted); font-size: 11px; }
 
-/* Amount input override — compact and clean */
+/* Amount input override â€” compact and clean */
 .custom-amount-wrap {
   display: flex;
   align-items: center;
@@ -726,7 +726,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .inner-hero-actions { display: flex; align-items: center; gap: 24px; margin-top: 28px; }
 .inner-hero-visual { position: relative; }
 .inner-hero-image { width: 100%; height: auto; display: block; border-radius: var(--radius-card); }
-.education-hero-image, .wellbeing-hero-image, .livelihoods-hero-image, .getinvolved-hero-image {}
+
 .initiative-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; }
 .initiative-card { min-height: 190px; padding: 24px; background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius-card); }
 .initiative-icon { width: 42px; height: 42px; display: grid; place-items: center; color: var(--forest); background: var(--color-blush); border-radius: 50%; }
@@ -780,7 +780,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .bank-transfer-note { margin: 10px 0 0; color: var(--muted); font-size: 10px; line-height: 1.65; }
 .bank-transfer-note a { color: var(--forest); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 
-/* ── Focus Areas inline strip ── */
+/* â”€â”€ Focus Areas inline strip â”€â”€ */
 .focus-strip {
   background: var(--cream);
   padding: 36px 0 44px;
@@ -887,7 +887,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
   .focus-pill-img { width: 76px; height: 76px; }
 }
 
-/* ── Founder page ── */
+/* â”€â”€ Founder page â”€â”€ */
 .founder-page { background: var(--cream); }
 
 .fd-hero { background: var(--cream); padding-block: 80px 0; overflow: hidden; }
@@ -1269,7 +1269,6 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
   .fd-team-grid { grid-template-columns: 1fr; }
   .fd-awards-grid { grid-template-columns: 1fr; }
 
-
 }
 
 /* Footer address & reg */
@@ -1391,7 +1390,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .approach-step h3 { margin: 0 0 8px; font-family: var(--serif); font-size: 20px; font-weight: 400; }
 .approach-step p { max-width: 245px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.75; }
 .team-section { display: grid; grid-template-columns: 1fr 1fr; min-height: 450px; }
-.team-photo { min-height: 390px; background: url("/images/Community Welfare — Supporting families.png") center / cover; }
+.team-photo { min-height: 390px; background: url("/images/Community Welfare â€” Supporting families.png") center / cover; }
 .team-copy { padding: 67px max(44px, calc((100vw - 1200px) / 2)) 60px 65px; color: white; background: var(--forest); }
 .team-copy h2 { margin: 17px 0 14px; font-family: var(--serif); font-size: clamp(39px, 4.4vw, 55px); font-weight: 400; line-height: 1.05; }
 .team-copy h2 em { color: var(--color-blush); }
@@ -1464,12 +1463,12 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .why-photo {
   position: relative;
   min-height: 355px;
-  background: url("/images/Community Welfare — Supporting families.png") center / cover;
+  background: url("/images/Community Welfare â€” Supporting families.png") center / cover;
   border-radius: var(--radius-card);
 }
 .why-copy .text-link { margin-top: 12px; color: var(--forest); }
 .philosophy-section { background: var(--color-surface-warm); }
-.philosophy-photo { background-image: url("/images/Child Welfare — Protecting.png"); }
+.philosophy-photo { background-image: url("/images/Child Welfare â€” Protecting.png"); }
 .philosophy-points { display: grid; gap: 0; margin-top: 20px; border-top: 1px solid var(--line); }
 .philosophy-points p { margin: 0; padding: 11px 0; display: flex; gap: 14px; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 11px; }
 .philosophy-points span { color: var(--color-rose); font-size: 9px; letter-spacing: .1em; }
@@ -1508,7 +1507,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .team-heading > p { margin-bottom: 18px; }
 .team-heading .text-link { color: var(--forest); }
 .team-photo-panel { position: relative; min-height: 340px; }
-.team-photo { position: absolute; inset: 0 0 16px; min-height: 0; background: url("/images/Community Welfare — Supporting families.png") center / cover; border-radius: var(--radius-card); }
+.team-photo { position: absolute; inset: 0 0 16px; min-height: 0; background: url("/images/Community Welfare â€” Supporting families.png") center / cover; border-radius: var(--radius-card); }
 .team-placeholder { position: absolute; right: 12px; bottom: 0; max-width: 290px; padding: 13px 17px; display: flex; align-items: center; gap: 11px; color: var(--forest); background: var(--paper); border: 1px solid var(--line); border-radius: 10px; }
 .team-placeholder svg { flex: 0 0 auto; }
 .team-placeholder p { margin: 0; color: var(--muted); font-size: 9px; line-height: 1.55; }
@@ -1522,7 +1521,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .partnerships-footer { margin-top: 18px; display: flex; align-items: center; justify-content: space-between; gap: 15px; color: var(--muted); font-size: 9px; }
 .partnerships-footer .quiet-link { color: var(--forest); font-size: 10px; }
 .future-section { background: var(--color-surface-warm); }
-.future-photo { background-image: url("/images/Environmental Protection — Preserving.png"); }
+.future-photo { background-image: url("/images/Environmental Protection â€” Preserving.png"); }
 .future-note { margin-top: 21px; padding: 13px 15px; display: flex; align-items: center; gap: 11px; color: var(--forest); background: var(--color-blush); border-radius: 9px; font-size: 10px; }
 .future-note svg { flex: 0 0 auto; }
 
@@ -1757,5 +1756,4 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
-
 

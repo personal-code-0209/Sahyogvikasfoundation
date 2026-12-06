@@ -132,7 +132,7 @@ export default function FounderPage() {
             </div>
             <div className="fd-journey-img-col">
               <img
-                src="/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg"
+                src="/images/Professional Man in Navy Suit.png"
                 alt="Founder in the community"
                 className="fd-journey-img"
               />

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Quote } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Quote, Star, Trophy, Heart } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Our Founder",
@@ -21,6 +21,33 @@ const values = [
   { label: "Long-term Thinking", desc: "Building foundations that outlast any single programme or initiative." },
 ];
 
+const team = [
+  {
+    name: "Pawan",
+    role: "Founder & Director",
+    img: "/images/WhatsApp Image 2026-12-06 at 9.24.03 PM.jpeg",
+    quote: "Change begins when we choose to listen.",
+  },
+  {
+    name: "Team Member",
+    role: "Programme Lead",
+    img: "/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg",
+    quote: "Every community has the answers — we help find them.",
+  },
+  {
+    name: "Team Member",
+    role: "Community Outreach",
+    img: "/images/WhatsApp Image 2026-12-06 at 9.24.03 PM (1).jpeg",
+    quote: "Real change is built one relationship at a time.",
+  },
+];
+
+const awards = [
+  { icon: <Trophy size={20} />, title: "Community Impact Recognition", year: "2024", body: "Recognised for grassroots development work across South Delhi communities." },
+  { icon: <Star size={20} />, title: "NGO Excellence Award", year: "2023", body: "Acknowledged for transparent governance and community-first approach." },
+  { icon: <Heart size={20} />, title: "Social Welfare Commendation", year: "2023", body: "Commended for outreach programmes in health awareness and education." },
+];
+
 export default function FounderPage() {
   return (
     <div className="founder-page">
@@ -34,11 +61,11 @@ export default function FounderPage() {
             <p>
               Sahyog Vikas Foundation was built on a simple belief — that every
               person deserves the opportunity, dignity and support to shape a
-              better future. That belief begins with its founder.
+              better future. That belief begins with its founder, <strong>Pawan</strong>.
             </p>
             <div className="fd-hero-actions">
-              <a className="button button-dark" href="#founder-message">
-                Read the message <ArrowRight size={16} />
+              <a className="button button-dark" href="#founder-journey">
+                Read the story <ArrowRight size={16} />
               </a>
               <Link className="text-link" href="/about" style={{ color: "var(--forest)" }}>
                 Our story <ArrowUpRight size={15} />
@@ -46,7 +73,11 @@ export default function FounderPage() {
             </div>
           </div>
           <div className="fd-hero-visual">
-            <div className="fd-hero-photo" role="img" aria-label="Founder of Sahyog Vikas Foundation" />
+            <img
+              src="/images/WhatsApp Image 2026-12-06 at 9.24.03 PM.jpeg"
+              alt="Founder of Sahyog Vikas Foundation"
+              className="fd-hero-photo-img"
+            />
             <div className="fd-hero-badge">
               <span className="fd-badge-year">Est.</span>
               <span className="fd-badge-num">2022</span>
@@ -56,30 +87,71 @@ export default function FounderPage() {
         </div>
       </section>
 
-      {/* ── Founder intro ── */}
-      <section className="fd-intro section-pad">
-        <div className="page-shell fd-intro-grid">
-          <div className="fd-intro-label">
-            <span className="section-label"><span className="label-line" />THE PERSON</span>
+      {/* ── Emotional Journey ── */}
+      <section className="fd-journey section-pad" id="founder-journey">
+        <div className="page-shell">
+          <div className="fd-journey-header">
+            <span className="eyebrow"><span className="label-line" />THE JOURNEY</span>
+            <h2>From a single question<br />to <em>a thousand lives touched.</em></h2>
           </div>
-          <div className="fd-intro-copy">
-            <h2>Driven by the belief that<br /><em>change starts with listening.</em></h2>
-            <p>
-              The founder of Sahyog Vikas Foundation brings together a deep
-              commitment to community welfare, social equity and sustainable
-              development. With a background rooted in grassroots engagement,
-              the foundation was established to create a structured, accountable
-              and compassionate platform for meaningful change.
-            </p>
-            <p>
-              The name itself reflects the founding philosophy — <em>Sahyog</em>,
-              meaning cooperation and support, and <em>Vikas</em>, meaning growth
-              and development. Together, they describe not just an organisation
-              but a way of working with people.
-            </p>
-            <div className="fd-intro-reg">
-              <span>CIN: U85500DL2022NPL404054</span>
-              <span>Registered NGO · Delhi, India</span>
+          <div className="fd-journey-grid">
+            <div className="fd-journey-story">
+              <p className="fd-story-lead">
+                It started not with a grand plan, but with a quiet walk through
+                the lanes of Sangam Vihar — and a question that refused to leave:
+                <em> "Why do some children never get the chance to dream?"</em>
+              </p>
+              <p>
+                Growing up witnessing the invisible walls that separate
+                opportunity from those who need it most, our founder carried a
+                deep restlessness. Not anger — but a gentle, persistent ache to
+                do something. Anything. Something real.
+              </p>
+              <p>
+                The early days were humbling. There was no office, no funding,
+                no roadmap. Just a notebook, a phone and the willingness to sit
+                with families, listen to their stories and ask — not tell —
+                what they needed. Those conversations became the foundation of
+                everything Sahyog Vikas stands for today.
+              </p>
+              <p>
+                In 2022, what had begun as a personal mission became a
+                registered organisation. But the founder never let the paperwork
+                change the spirit. Every programme, every focus area, every
+                decision still begins the same way it always has — by listening
+                first.
+              </p>
+              <p>
+                Today, Sahyog Vikas Foundation works across nine areas of
+                community development. But for the founder, the measure of
+                success has never been numbers. It is the child who now goes to
+                school. The woman who started her own small business. The
+                elderly man who finally received the healthcare he deserved.
+              </p>
+              <p className="fd-story-closing">
+                <em>
+                  "I did not build this foundation. The communities did.
+                  I just had the privilege of walking alongside them."
+                </em>
+              </p>
+            </div>
+            <div className="fd-journey-photos">
+              <div className="fd-journey-photo-main">
+                <img
+                  src="/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg"
+                  alt="Founder in the community"
+                />
+              </div>
+              <div className="fd-journey-photo-secondary">
+                <img
+                  src="/images/WhatsApp Image 2026-12-06 at 9.24.03 PM (1).jpeg"
+                  alt="Founder with community members"
+                />
+                <div className="fd-journey-stat">
+                  <span className="fd-stat-num">9</span>
+                  <span className="fd-stat-label">Focus Areas<br />of Impact</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -99,8 +171,8 @@ export default function FounderPage() {
             <div className="fd-quote-attr">
               <div className="fd-quote-line" />
               <div>
-                <strong>Founder, Sahyog Vikas Foundation</strong>
-                <span>New Delhi, India</span>
+                <strong>Pawan</strong>
+                <span>Founder, Sahyog Vikas Foundation · New Delhi, India</span>
               </div>
             </div>
           </div>
@@ -126,6 +198,60 @@ export default function FounderPage() {
             <Link className="fd-message-link" href="/contact">
               Get in touch <ArrowUpRight size={14} />
             </Link>
+            <div className="fd-message-contact">
+              <a href="mailto:info@sahyogvikas.org">info@sahyogvikas.org</a>
+              <a href="tel:+918368739942">+91 83687 39942</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Team ── */}
+      <section className="fd-team section-pad">
+        <div className="page-shell">
+          <div className="section-heading">
+            <div>
+              <span className="eyebrow"><span className="label-line" />THE PEOPLE</span>
+              <h2>The hearts behind<br /><em>the work.</em></h2>
+            </div>
+            <p>Every person on this team chose to be here — not for a title, but for a purpose.</p>
+          </div>
+          <div className="fd-team-grid">
+            {team.map((member) => (
+              <article className="fd-team-card" key={member.name + member.role}>
+                <div className="fd-team-photo-wrap">
+                  <img src={member.img} alt={member.name} className="fd-team-photo" />
+                </div>
+                <div className="fd-team-body">
+                  <span className="fd-team-role">{member.role}</span>
+                  <h3>{member.name}</h3>
+                  <p className="fd-team-quote">&ldquo;{member.quote}&rdquo;</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Awards ── */}
+      <section className="fd-awards section-pad">
+        <div className="page-shell">
+          <div className="section-heading">
+            <div>
+              <span className="eyebrow"><span className="label-line" />RECOGNITION</span>
+              <h2>Acknowledged for<br /><em>making a difference.</em></h2>
+            </div>
+            <p>Recognition that belongs not to us, but to every community that trusted us.</p>
+          </div>
+          <div className="fd-awards-grid">
+            {awards.map((award) => (
+              <article className="fd-award-card" key={award.title}>
+                <div className="fd-award-icon">{award.icon}</div>
+                <span className="fd-award-year">{award.year}</span>
+                <h3>{award.title}</h3>
+                <p>{award.body}</p>
+              </article>
+            ))}
           </div>
         </div>
       </section>

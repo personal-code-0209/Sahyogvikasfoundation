@@ -1188,11 +1188,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
   letter-spacing: -.025em;
 }
 .fd-journey-title em { color: var(--forest); }
-.fd-journey-text-col p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.95;
-}
+.fd-journey-text-col p { margin: 0 0 16px; color: var(--muted); font-size: 13px; line-height: 1.95; }
 .fd-story-lead {
   font-family: var(--serif);
   font-size: 18px !important;
@@ -1761,3 +1757,4 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+

@@ -1175,7 +1175,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .fd-journey-header h2 em { color: var(--forest); }
 .fd-journey-grid {
   display: grid;
-  grid-template-columns: 1fr .85fr;
+  grid-template-columns: .85fr 1fr;
   gap: 72px;
   align-items: start;
 }

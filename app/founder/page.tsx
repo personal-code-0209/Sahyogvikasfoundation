@@ -83,6 +83,14 @@ export default function FounderPage() {
             <h2>From a single question<br />to <em>a thousand lives touched.</em></h2>
           </div>
           <div className="fd-journey-grid">
+            <div className="fd-journey-photos">
+              <div className="fd-journey-photo-main">
+                <img
+                  src="/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg"
+                  alt="Founder in the community"
+                />
+              </div>
+            </div>
             <div className="fd-journey-story">
               <p className="fd-story-lead">
                 It started not with a grand plan, but with a quiet walk through
@@ -122,15 +130,6 @@ export default function FounderPage() {
                   I just had the privilege of walking alongside them."
                 </em>
               </p>
-            </div>
-            <div className="fd-journey-photos">
-              <div className="fd-journey-photo-main">
-                <img
-                  src="/images/WhatsApp Image 2026-12-06 at 9.14.15 PM.jpeg"
-                  alt="Founder in the community"
-                />
-              </div>
-            </div>
           </div>
         </div>
       </section>

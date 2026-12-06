@@ -41,6 +41,7 @@ export default function SiteFooter() {
         <div className="footer-column">
           <h3>Explore</h3>
           <Link href="/about">Our story</Link>
+          <Link href="/founder">Our founder</Link>
           <Link href="/programs">What we do</Link>
           <Link href="/education">Education & learning</Link>
           <Link href="/wellbeing">Community wellbeing</Link>

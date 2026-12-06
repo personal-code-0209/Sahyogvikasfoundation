@@ -90,38 +90,23 @@ export default function FounderPage() {
               <p>
                 Growing up witnessing the invisible walls that separate
                 opportunity from those who need it most, our founder carried a
-                deep restlessness. Not anger — but a gentle, persistent ache to
-                do something real.
+                gentle, persistent ache to do something real.
               </p>
               <p>
-                The early days were humbling. There was no office, no funding,
-                no roadmap. Just a notebook, a phone and the willingness to sit
-                with families and listen. Those conversations became the
-                foundation of everything Sahyog Vikas stands for today.
+                The early days were humbling — no office, no funding, no roadmap.
+                Just a notebook, a phone and the willingness to sit with families
+                and listen. Those conversations became the foundation of
+                everything Sahyog Vikas stands for today.
               </p>
               <p>
-                In 2022, what had begun as a personal mission became a
-                registered organisation. Every programme, every focus area,
-                every decision still begins the same way — by listening first.
-              </p>
-              <p>
-                Today, Sahyog Vikas Foundation touches lives across nine areas
-                of community development — from education and healthcare to
-                livelihoods and environmental care. Each area was chosen not
-                from a report, but from a real conversation with a real person
-                who needed something the world had not yet given them.
-              </p>
-              <p>
-                The foundation has grown, but the founder has not changed. The
-                same curiosity, the same humility, the same belief that no
-                problem is too small to matter and no person is too ordinary to
-                deserve dignity — these remain at the heart of everything.
+                In 2022, a personal mission became a registered organisation.
+                Every programme, every focus area, every decision still begins
+                the same way — by listening first.
               </p>
               <p>
                 What began as one person asking one question has become a
                 movement of volunteers, partners and community members who
-                believe, together, that change is not only possible — it is
-                already happening.
+                believe that change is not only possible — it is already happening.
               </p>
               <p className="fd-story-closing">
                 <em>

@@ -79,11 +79,6 @@ export default function ProgramsPage() {
                   <img src={area.img} alt={area.lines.join(" ")} className="focus-pill-img" />
                   <span className="focus-pill-ring" style={{ borderColor: area.color + "33" }} />
                 </div>
-                <span className="focus-pill-name">
-                  {area.lines.map((line, i) => (
-                    <span key={i}>{line}{i < area.lines.length - 1 && <br />}</span>
-                  ))}
-                </span>
               </div>
             ))}
           </div>

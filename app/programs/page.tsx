@@ -72,8 +72,7 @@ export default function ProgramsPage() {
       {/* ── Focus Areas inline strip ── */}
       <section className="focus-strip">
         <div className="focus-strip-inner">
-          <p className="focus-strip-label">OUR FOCUS AREAS</p>
-          <div className="focus-strip-row">
+<div className="focus-strip-row">
             {focusAreas.map((area) => (
               <div className="focus-pill" key={area.label}>
                 <div

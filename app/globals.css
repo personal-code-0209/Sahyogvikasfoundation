@@ -816,8 +816,8 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 }
 .focus-pill-icon {
   position: relative;
-  width: 76px;
-  height: 76px;
+  width: 100px;
+  height: 100px;
   border-radius: 50%;
   border: none;
   display: flex;
@@ -843,8 +843,8 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 }
 .focus-pill:hover .focus-pill-ring { opacity: 1; }
 .focus-pill-img {
-  width: 76px;
-  height: 76px;
+  width: 100px;
+  height: 100px;
   object-fit: cover;
   display: block;
   border-radius: 50%;
@@ -861,8 +861,8 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .focus-pill:hover .focus-pill-name { color: var(--forest); }
 @media (max-width: 1000px) {
   .focus-strip-inner { width: calc(100% - 72px); }
-  .focus-pill-icon { width: 64px; height: 64px; }
-  .focus-pill-img { width: 64px; height: 64px; }
+  .focus-pill-icon { width: 84px; height: 84px; }
+  .focus-pill-img { width: 84px; height: 84px; }
   .focus-pill-name { font-size: 9.5px; }
 }
 @media (max-width: 720px) {
@@ -880,11 +880,11 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
   .focus-strip-row::-webkit-scrollbar { display: none; }
   .focus-pill {
     flex: 0 0 auto;
-    width: 88px;
+    width: 100px;
     scroll-snap-align: start;
   }
-  .focus-pill-icon { width: 60px; height: 60px; }
-  .focus-pill-img { width: 60px; height: 60px; }
+  .focus-pill-icon { width: 76px; height: 76px; }
+  .focus-pill-img { width: 76px; height: 76px; }
 }
 
 /* ── Founder page ── */

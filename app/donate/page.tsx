@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FocusAreas from "@/components/FocusAreas";
 import { ArrowRight, BookOpen, CircleCheck, HandHeart, HeartPulse, PawPrint, TreePine, UsersRound, Building2 } from "lucide-react";
 import SubmissionForm from "@/components/SubmissionForm";
 
@@ -36,26 +37,7 @@ export default function DonatePage() {
         </div>
       </section>
 
-      {/* ── Causes strip ── */}
-      <section className="donate-causes-section">
-        <div className="page-shell">
-          <p className="donate-causes-label">YOUR CONTRIBUTION SUPPORTS</p>
-          <div className="donate-causes-grid">
-            {causes.map((c) => (
-              <div className="donate-cause-card" key={c.label}>
-                <div className="donate-cause-img-wrap">
-                  <img src={c.img} alt={c.label} />
-                </div>
-                <div className="donate-cause-body">
-                  <span className="donate-cause-icon">{c.icon}</span>
-                  <strong>{c.label}</strong>
-                  <p>{c.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <FocusAreas />
 
       {/* ── Form + Bank ── */}
       <section className="donate-form-section section-pad">
@@ -121,6 +103,27 @@ export default function DonatePage() {
           <Link href="/get-involved">Get involved <ArrowRight size={14} /></Link>
         </div>
       </div>
+
+      {/* ── Causes strip ── */}
+      <section className="donate-causes-section">
+        <div className="page-shell">
+          <p className="donate-causes-label">YOUR CONTRIBUTION SUPPORTS</p>
+          <div className="donate-causes-grid">
+            {causes.map((c) => (
+              <div className="donate-cause-card" key={c.label}>
+                <div className="donate-cause-img-wrap">
+                  <img src={c.img} alt={c.label} />
+                </div>
+                <div className="donate-cause-body">
+                  <span className="donate-cause-icon">{c.icon}</span>
+                  <strong>{c.label}</strong>
+                  <p>{c.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
     </div>
   );

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import FocusAreas from "@/components/FocusAreas";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -83,6 +84,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <FocusAreas />
 
       <section aria-labelledby="commitments-heading" className="trust-section">
         <div className="page-shell trust-inner">

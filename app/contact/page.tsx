@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FocusAreas from "@/components/FocusAreas";
 import { ArrowUpRight, Clock3, HandHeart, MapPin, Phone } from "lucide-react";
 import SubmissionForm from "@/components/SubmissionForm";
 
@@ -10,8 +11,9 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <section className="contact-page section-pad">
-      <div className="page-shell contact-grid">
+    <>
+      <section className="contact-page section-pad">
+        <div className="page-shell contact-grid">
         <div className="contact-copy">
           <span className="eyebrow"><span className="label-line" /> LET&apos;S CONNECT</span>
           <h1>Every good thing<br />starts with <em>a hello.</em></h1>
@@ -48,7 +50,9 @@ export default function ContactPage() {
           <div className="form-card-heading"><span>YOUR NOTE</span><span className="form-card-icon"><ArrowUpRight size={16} /></span></div>
           <SubmissionForm kind="contact" />
         </div>
-      </div>
-    </section>
+        </div>
+      </section>
+      <FocusAreas />
+    </>
   );
 }

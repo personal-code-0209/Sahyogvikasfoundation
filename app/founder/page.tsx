@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FocusAreas from "@/components/FocusAreas";
 import { ArrowRight, ArrowUpRight, Quote, Star, Trophy, Heart } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -74,6 +75,8 @@ export default function FounderPage() {
           </div>
         </div>
       </section>
+
+      <FocusAreas />
 
       {/* ── Emotional Journey ── */}
       <section className="fd-journey section-pad" id="founder-journey">

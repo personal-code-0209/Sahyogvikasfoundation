@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import SiteDonationPopup from "@/components/SiteDonationPopup";
+import SocialDock from "@/components/SocialDock";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -31,6 +32,7 @@ export default function RootLayout({
         <main>{children}</main>
         <SiteFooter />
         <SiteDonationPopup />
+        <SocialDock />
       </body>
     </html>
   );

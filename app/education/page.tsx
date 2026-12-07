@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FocusAreas from "@/components/FocusAreas";
 import { ArrowRight, ArrowUpRight, BookOpen, BookOpenCheck, GraduationCap, Lightbulb, Pencil, Users } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -59,6 +60,8 @@ export default function EducationPage() {
           </div>
         </div>
       </section>
+
+      <FocusAreas />
 
       <section className="inner-impact section-pad" style={{ background: "var(--paper)" }}>
         <div className="page-shell">

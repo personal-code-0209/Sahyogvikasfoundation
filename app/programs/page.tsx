@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpenCheck, HeartPulse, Sprout } from "lucide-react";
+import FocusAreas from "@/components/FocusAreas";
 
 export const metadata: Metadata = {
   title: "Our programs",
@@ -43,18 +44,6 @@ const programs = [
   },
 ];
 
-const focusAreas = [
-  { lines: ["Rural", "Transformation"], color: "#681B38", img: "/images/Rural Transformation Community Emblem (1).png" },
-  { lines: ["Health"], color: "#2e7d6b", img: "/images/Caring Doctor and Child Health Badge.png" },
-  { lines: ["Education"], color: "#1a5fa8", img: "/images/Learning Together, Growing Together.png" },
-  { lines: ["Sports for", "Development"], color: "#b05e00", img: "/images/Rural Sports for Development Badge.png" },
-  { lines: ["Women", "Empowerment"], color: "#8b2252", img: "/images/Women Empowerment_ Strength in Unity.png" },
-  { lines: ["Disaster", "Management"], color: "#5a3e00", img: "/images/Rural Women Empowerment Badge.png" },
-  { lines: ["Arts, Culture", "& Heritage"], color: "#4a3080", img: "/images/Indian Arts, Culture and Heritage Emblem.png" },
-  { lines: ["Environment", "& Animal Welfare"], color: "#2d6a2d", img: "/images/Environment & Animal Welfare Emblem.png" },
-  { lines: ["Urban", "Renewal"], color: "#1e4d6b", img: "/images/Urban Renewal City Emblem.png" },
-];
-
 export default function ProgramsPage() {
   return (
     <>
@@ -69,26 +58,7 @@ export default function ProgramsPage() {
         </div>
       </section>
 
-      {/* ── Focus Areas inline strip ── */}
-      <section className="focus-strip">
-        <div className="focus-strip-inner">
-<div className="focus-strip-row">
-            {focusAreas.map((area) => (
-              <div className="focus-pill" key={area.lines[0]}>
-                <div className="focus-pill-icon">
-                  <img src={area.img} alt="" className="focus-pill-img" />
-                  <span className="focus-pill-ring" style={{ borderColor: area.color + "33" }} />
-                </div>
-                <span className="focus-pill-name">
-                  {area.lines.map((line, i) => (
-                    <span key={i}>{line}{i < area.lines.length - 1 && <br />}</span>
-                  ))}
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <FocusAreas />
 
       <section className="program-list page-shell">
         {programs.map((program) => (

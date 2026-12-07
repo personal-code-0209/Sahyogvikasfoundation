@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FocusAreas from "@/components/FocusAreas";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -109,6 +110,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <FocusAreas />
 
       <section className="about-story-section section-pad" id="our-story">
         <div className="page-shell about-story-grid">

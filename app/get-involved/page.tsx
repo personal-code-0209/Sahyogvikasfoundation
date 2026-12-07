@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FocusAreas from "@/components/FocusAreas";
 import { ArrowRight, ArrowUpRight, BriefcaseBusiness, HandHeart, Megaphone, Share2, UsersRound } from "lucide-react";
 import SubmissionForm from "@/components/SubmissionForm";
 
@@ -65,6 +66,8 @@ export default function GetInvolvedPage() {
           </div>
         </div>
       </section>
+
+      <FocusAreas />
 
       <section className="inner-impact section-pad" style={{ background: "var(--paper)" }}>
         <div className="page-shell">

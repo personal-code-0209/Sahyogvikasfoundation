@@ -4,6 +4,7 @@ import { ArrowUpRight, MapPin, MoveUpRight, Phone } from "lucide-react";
 
 export default function SiteFooter() {
   return (
+    <>
     <footer className="site-footer">
       <div className="footer-main">
         <div className="footer-intro">
@@ -34,7 +35,7 @@ export default function SiteFooter() {
               <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
             </a>
             <a href="https://www.youtube.com/@SahyogVikasFoundation" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A2.78 2.78 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
             </a>
           </div>
         </div>
@@ -55,6 +56,9 @@ export default function SiteFooter() {
           <p>Questions, ideas or a partnership in mind? We would love to hear from you.</p>
           <a className="footer-email" href="mailto:info@sahyogvikas.org">
             info@sahyogvikas.org <ArrowUpRight size={13} />
+          </a>
+          <a className="footer-email" href="mailto:Sahyogvikasfoundation@gmail.com" style={{marginTop:"6px"}}>
+            Sahyogvikasfoundation@gmail.com <ArrowUpRight size={13} />
           </a>
           <a className="footer-email" href="tel:+918368739942" style={{marginTop:"6px", display:"flex", alignItems:"center", gap:"6px"}}>
             <Phone size={12} /> +91 83687 39942
@@ -81,5 +85,6 @@ export default function SiteFooter() {
         <span>Made with care, for people and place.</span>
       </div>
     </footer>
+    </>
   );
 }

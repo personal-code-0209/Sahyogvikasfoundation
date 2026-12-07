@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FocusAreas from "@/components/FocusAreas";
 
 export const metadata: Metadata = {
   title: "Terms of use",
@@ -8,8 +9,9 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <section className="privacy-page section-pad">
-      <div className="privacy-content">
+    <>
+      <section className="privacy-page section-pad">
+        <div className="privacy-content">
         <span className="eyebrow"><span className="label-line" /> USING THIS WEBSITE</span>
         <h1>Clear, respectful<br /><em>terms of use.</em></h1>
         <p className="privacy-intro">These draft terms describe the intended use of the Sahyog Vikas Foundation website. The foundation should review them and add its verified legal details before launch.</p>
@@ -34,7 +36,9 @@ export default function TermsPage() {
           <p>For a question about these terms, please <Link href="/contact">contact the foundation</Link>.</p>
         </article>
         <p className="privacy-review-note">This is a starter notice, not legal advice. Have it reviewed for the foundation’s jurisdiction, registration, services and applicable regulations before launch.</p>
-      </div>
-    </section>
+        </div>
+      </section>
+      <FocusAreas />
+    </>
   );
 }

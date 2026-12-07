@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FocusAreas from "@/components/FocusAreas";
 
 export const metadata: Metadata = {
   title: "Privacy",
@@ -8,8 +9,9 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <section className="privacy-page section-pad">
-      <div className="privacy-content">
+    <>
+      <section className="privacy-page section-pad">
+        <div className="privacy-content">
         <span className="eyebrow"><span className="label-line" /> YOUR INFORMATION</span>
         <h1>Your trust matters.<br /><em>So does your privacy.</em></h1>
         <p className="privacy-intro">This notice explains what information this website collects when you contact us or submit a donation pledge, and how it is used.</p>
@@ -30,7 +32,9 @@ export default function PrivacyPage() {
           <p>You can ask us to access, correct or delete information you submitted, subject to applicable record-keeping obligations. Use the <Link href="/contact">contact form</Link> and mention “Privacy request” in your message.</p>
         </article>
         <p className="privacy-review-note">Before launch, the foundation should review this notice, identify its hosting and database providers, and add any required registration, grievance and contact details.</p>
-      </div>
-    </section>
+        </div>
+      </section>
+      <FocusAreas />
+    </>
   );
 }
